@@ -1,2 +1,2 @@
-# .github.io
-Portfolio de Mohamed KHATOUEV, étudiant en BTS SIO
+# amelia-pilou.github.io
+Portfolio d'Amélia Pilou, étudiante en BTS SIO
