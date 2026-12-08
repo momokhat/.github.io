@@ -133,6 +133,40 @@ body { /* pour définir une marge du haut */
     padding: 0;
 }
 
+/* Pour empêcher la déformation de la partie Formation selon la STA */
+@media (min-width: 500px) {
+    #parcours .date {
+        width: 20%;
+    }
+    #parcours .details {
+        width: 80%;
+    }
+}
+@media (min-width: 768px) {
+    #parcours .date {
+        width: 25%;
+    }
+    #parcours .details {
+        width: 75%;
+    }
+}
+@media (min-width: 992px) {
+    #parcours .date {
+        width: 17%;
+    }
+    #parcours .details {
+        width: 83%;
+    }
+}
+@media (min-width: 1200px) {
+    #parcours .date {
+        width: 13%;
+    }
+    #parcours .details {
+        width: 87%;
+    }
+}
+
 /******************************************
 *	Expérience professionnelle
 ******************************************/

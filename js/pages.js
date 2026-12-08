@@ -16,4 +16,4 @@ document.addEventListener("DOMContentLoaded", function () {
 
         });
     }, 100); // Petit délai pour laisser le temps au header de se charger 
-});
+}); 
